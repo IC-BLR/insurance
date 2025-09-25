@@ -1,0 +1,173 @@
+{
+  "title": "Insurance Platform",
+  "navItems": [
+    { "id": "dashboard", "label": "Dashboard", "path": "/dashboard", "icon": "Home" },
+    { "id": "upload", "label": "Upload", "path": "/upload", "icon": "Upload" },
+    { "id": "contracts", "label": "Generate", "path": "/contracts", "icon": "Sparkles" },
+    { "id": "library", "label": "Document Library", "path": "/library", "icon": "Library" },
+    { "id": "chat", "label": "Chat", "path": "/chat", "icon": "MessageSquare" }
+  ],
+  "labels": {
+    "welcome": "Welcome",
+    "logout": "Logout",
+    "processing": "Processing..."
+  },
+
+  "dashboard": {
+    "chartTypes": [
+      "B Chart",
+      "Line Chart",
+      "Scatter Plot",
+      "Histogram",
+      "Box Plot",
+      "Pie Chart"
+    ],
+    "aggFunctions": ["sum", "mean", "count", "max", "min"],
+    "defaults": {
+      "pageSize": 50,
+      "initialChartType": "Bar Chart",
+      "initialAgg": "sum",
+      "initialFolder": "All",
+      "defaultDocId": null
+    },
+    "exampleMetrics": [
+      { "id": "life", "title": "Life Insurance", "value": 12, "subtitle": "Active Policies", "color": "primary" },
+      { "id": "property", "title": "Property Insurance", "value": 8, "subtitle": "Properties Covered", "color": "secondary" },
+      { "id": "auto", "title": "Auto Insurance", "value": 25, "subtitle": "Vehicles in Fleet", "color": "success" }
+    ],
+    "labels": {
+      "documents": "Documents",
+      "filters": "Filters",
+      "chartBuilderTitle": "Chart Builder",
+      "dataPreviewTitle": "Data Preview",
+      "loadingText": "Loading...",
+      "refreshText": "Refresh",
+      "selectDocumentPlaceholder": "Select a document",
+      "noDocumentsText": "No documents",
+      "generateChartText": "Generate Chart",
+      "getAISuggestionsText": "Get AI Suggestions",
+      "generateInsightsText": "Generate AI Insights",
+      "aiSuggestionText": "AI Suggestion:",
+      "rowsPerPageLabel": "Rows per page"
+    }
+  },
+
+  "upload": {
+    "validExtensions": [".pdf", ".doc", ".docx", ".txt", ".pptx", ".xlsx", ".csv"],
+    "validMimeTypes": [
+      "application/pdf",
+      "text/plain",
+      "application/msword",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "application/vnd.ms-excel",
+      "text/csv",
+      "application/csv"
+    ],
+    "maxFileSize": 5242880,
+    "folderRegex": "^[A-Za-z0-9_\\-./ ]+$",
+    "maxFiles": 20,
+    "labels": {
+      "title": "Upload Documents",
+      "subtitle": "Upload and process documents for AI-powered analysis",
+      "dropAreaTitle": "Upload your documents",
+      "dropAreaHint": "Drag and drop files here, or click to select files",
+      "selectButtonText": "Select Files",
+      "uploadingText": "Uploading documents...",
+      "uploadingHint": "Please wait while your documents are being processed...",
+      "successText": "Successfully uploaded {count} document(s) to \"{folder}\"! Check the Document Library to view your files.",
+      "rejectedFileText": "Some files were rejected: {details}. Supported formats: PDF, DOCX, PPTX, TXT, XLSX, CSV (max {sizeLabel}).",
+      "uploadButtonText": "Upload Documents",
+      "folderPlaceholder": "e.g., Car Insurance/2025"
+    },
+    "defaults": {
+      "initialFolder": "Submission",
+      "showFolderChip": true
+    }
+  },
+  "generation": {
+  "labels": {
+    "headerTitle": "Insurance Policy Generator",
+    "headerSubtitle": "Create Life, Property and Auto  policies quickly",
+    "selectContractPlaceholder": "Select policy type",
+    "generatingText": "Creating your policy...",
+    "generateButton": "Create Policy",
+    "generatingButton": "Creating...",
+    "noContractsText": "No policies yet. Create one above to get started.",
+    "viewAllText": "View All in Library",
+    "deleteConfirmSuffix": "This cannot be undone.",
+    "viewInLibraryText": "View in Library"
+  },
+  "defaults": {
+    "initialSelectedType": "",
+    "showCount": 5
+  },
+  "initialContractTypes": {
+    "life_policy": {
+      "name": "Life Insurance Policy",
+      "description": "Protects beneficiaries with a lump-sum payout on policyholder death",
+      "required_fields": [
+        "policy_holder_name",
+        "beneficiary_name",
+        "coverage_amount",
+        "start_date",
+        "term_years",
+        "premium_amount"
+      ]
+    },
+    "property_policy": {
+      "name": "Property Insurance Policy",
+      "description": "Covers damage or loss to residential or commercial property",
+      "required_fields": [
+        "insured_name",
+        "property_address",
+        "coverage_type",
+        "coverage_amount",
+        "start_date",
+        "premium_amount"
+      ]
+    },
+    "auto_policy": {
+      "name": "Auto Insurance Policy",
+      "description": "Vehicle coverage including liability, collision and comprehensive",
+      "required_fields": [
+        "policy_holder_name",
+        "vehicle_make_model",
+        "vehicle_vin",
+        "coverage_type",
+        "start_date",
+        "premium_amount"
+      ]
+    
+   
+      
+    }
+  }
+},"library": {
+  "labels": {
+    "title": "Document Library",
+    "subtitle": "Manage and organize all your documents",
+    "searchPlaceholder": "Search documents or folders",
+    "filtersButton": "Filters",
+    "loadingText": "Loading document library...",
+    "emptyTitle": "No documents found",
+    "emptyBodyUpload": "Upload your first document to get started",
+    "emptyBodyAdjust": "Try adjusting your search or filters",
+    "itemsLabelSingular": "item",
+    "itemsLabelPlural": "items",
+    "refreshTooltip": "Refresh",
+    "viewAllText": "View All in Library",
+    "viewButton": "View",
+    "downloadButton": "Download"
+  },
+  "defaults": {
+    "showRootExpanded": true,
+    "visibleTags": 2
+  }
+}
+
+
+
+  
+}
