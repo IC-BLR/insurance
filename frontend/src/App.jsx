@@ -20,7 +20,8 @@ import Register from "@idp-pages/Register.jsx";
 import Login from '@idp-pages/Login.jsx';
 import DocumentLibrary from "@idp-pages/DocumentLibrary.jsx";
 import ChatWithDocuments from "@idp-pages/ChatWithDocuments";
-import ContractGeneration from "@idp-pages/ContractGeneration";
+import PolicyGeneration from "@idp-pages/ContractGeneration";
+import Compliance from "@idp-pages/compliance"
 
 import Layout from '@idp-src/components/Layout/Layout';
 import ProtectedRoute from '@idp-src/components/ProtectedRoute';
@@ -37,7 +38,7 @@ const theme =
 
 export default function App() {
   // read directly from JSON
-  const { title: appTitle, navItems, labels, dashboard, upload, generation,library } = insuranceCfg;
+  const { title, navItems, labels, dashboard, upload, generation,library } = insuranceCfg;
 
   return (
     <ThemeProvider theme={theme}>
@@ -45,8 +46,8 @@ export default function App() {
       <Router>
         <Routes>
           {/* Public routes */}
-          <Route path="/login" element={<Login title={`${appTitle} `} />} />
-          <Route path="/register" element={<Register title={`${appTitle}`} />} />
+          <Route path="/login" element={<Login title=  "Insurance Platform"/>} />
+          <Route path="/register" element={<Register title="Insurance Platform" />} />
 
           {/* Protected routes (app proper) */}
           <Route
@@ -54,7 +55,7 @@ export default function App() {
             element={
               <ProtectedRoute>
                 {/* Layout receives title, navItems, labels from JSON */}
-                <Layout title={appTitle} navItems={navItems} labels={labels}>
+                <Layout title= "Insurance Platform" navItems={navItems} labels={labels}>
                   {/* nested app routes inside the Layout */}
                   <Routes>
                     <Route
@@ -72,8 +73,8 @@ export default function App() {
 
                     <Route path="chat" element={<ChatWithDocuments />} />
 
-                    <Route path="contracts" element={<ContractGeneration config={generation} />} />
-
+                    <Route path="contracts" element={<PolicyGeneration />} />
+                    <Route path="compliance" element={<Compliance />} />
                     {/* fallback for unknown nested paths -> dashboard */}
                     <Route path="*" element={<Navigate to="/" replace />} />
                   </Routes>

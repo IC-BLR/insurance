@@ -1,17 +1,26 @@
 {
+  "layout": {
   "title": "Insurance Platform",
   "navItems": [
-    { "id": "dashboard", "label": "Dashboard", "path": "/dashboard", "icon": "Home" },
+    { "id": "dashboard", "label": "Dashboard", "path": "/", "icon": "Home" },
     { "id": "upload", "label": "Upload", "path": "/upload", "icon": "Upload" },
     { "id": "contracts", "label": "Generate", "path": "/contracts", "icon": "Sparkles" },
     { "id": "library", "label": "Document Library", "path": "/library", "icon": "Library" },
-    { "id": "chat", "label": "Chat", "path": "/chat", "icon": "MessageSquare" }
+    { "id": "chat", "label": "Chat", "path": "/chat", "icon": "MessageSquare" },
+    { "id": "compliance", "label": "Compliance", "path": "/compliance", "icon": "Library" }
   ],
   "labels": {
     "welcome": "Welcome",
     "logout": "Logout",
     "processing": "Processing..."
   },
+  "styles": {
+    "activeColor": "#3B82F6",
+    "inactiveColor": "#64748b",
+    "activeBg": "#EBF4FF",
+    "hoverBg": "#f8fafc"
+  }
+},
 
   "dashboard": {
     "chartTypes": [
